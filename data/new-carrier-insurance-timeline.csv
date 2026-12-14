@@ -16,16 +16,17 @@
 # license: CC BY 4.0 — cite XDate Alert, https://xdatealert.com/data/new-carrier-insurance-timeline
 
 event_type,age_bucket,min_days,max_days,carriers,insured,share_insured_pct
-new_authority,0-1 days,0,1,45,2,4.4
-new_authority,2-3 days,2,3,661,40,6.1
-new_authority,4-7 days,4,7,1031,135,13.1
-new_authority,8-14 days,8,14,1831,433,23.6
-new_authority,15-21 days,15,21,1279,400,31.3
-new_authority,22-30 days,22,30,2247,904,40.2
-new_authority,31-45 days,31,45,3267,1528,46.8
+new_authority,0-1 days,0,1,127,3,2.4
+new_authority,2-3 days,2,3,661,44,6.7
+new_authority,4-7 days,4,7,1031,139,13.5
+new_authority,8-14 days,8,14,1831,451,24.6
+new_authority,15-21 days,15,21,1279,402,31.4
+new_authority,22-30 days,22,30,2248,908,40.4
+new_authority,31-45 days,31,45,3267,1534,47
+reinstatement,0-1 days,0,1,78,3,3.8
 reinstatement,2-3 days,2,3,189,186,98.4
-reinstatement,4-7 days,4,7,309,196,63.4
-reinstatement,8-14 days,8,14,574,552,96.2
-reinstatement,15-21 days,15,21,549,518,94.4
+reinstatement,4-7 days,4,7,310,196,63.2
+reinstatement,8-14 days,8,14,578,553,95.7
+reinstatement,15-21 days,15,21,550,518,94.2
 reinstatement,22-30 days,22,30,780,706,90.5
-reinstatement,31-45 days,31,45,1250,1126,90.1
+reinstatement,31-45 days,31,45,1252,1127,90
