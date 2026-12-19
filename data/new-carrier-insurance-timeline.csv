@@ -12,21 +12,21 @@
 # behave alike. It measures FILINGS, so a carrier that bound coverage
 # yesterday may not appear insured until the filing lands.
 #
-# measured_on: 2026-12-18
+# measured_on: 2026-12-19
 # license: CC BY 4.0 — cite XDate Alert, https://xdatealert.com/data/new-carrier-insurance-timeline
 
 event_type,age_bucket,min_days,max_days,carriers,insured,share_insured_pct
-new_authority,0-1 days,0,1,361,12,3.3
-new_authority,2-3 days,2,3,661,57,8.6
-new_authority,4-7 days,4,7,742,101,13.6
-new_authority,8-14 days,8,14,1800,402,22.3
-new_authority,15-21 days,15,21,1693,572,33.8
-new_authority,22-30 days,22,30,2094,838,40
-new_authority,31-45 days,31,45,3598,1697,47.2
-reinstatement,0-1 days,0,1,111,13,11.7
-reinstatement,2-3 days,2,3,146,27,18.5
-reinstatement,4-7 days,4,7,257,140,54.5
-reinstatement,8-14 days,8,14,635,510,80.3
-reinstatement,15-21 days,15,21,617,589,95.5
-reinstatement,22-30 days,22,30,744,699,94
-reinstatement,31-45 days,31,45,1258,1158,92.1
+new_authority,0-1 days,0,1,327,9,2.8
+new_authority,2-3 days,2,3,623,51,8.2
+new_authority,4-7 days,4,7,802,112,14
+new_authority,8-14 days,8,14,1786,407,22.8
+new_authority,15-21 days,15,21,1833,630,34.4
+new_authority,22-30 days,22,30,1931,778,40.3
+new_authority,31-45 days,31,45,3632,1716,47.2
+reinstatement,0-1 days,0,1,85,6,7.1
+reinstatement,2-3 days,2,3,184,40,21.7
+reinstatement,4-7 days,4,7,251,77,30.7
+reinstatement,8-14 days,8,14,623,500,80.3
+reinstatement,15-21 days,15,21,613,584,95.3
+reinstatement,22-30 days,22,30,791,746,94.3
+reinstatement,31-45 days,31,45,1262,1162,92.1
